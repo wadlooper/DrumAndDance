@@ -1,4 +1,4 @@
- Details on the event here:
+Details on the event here:
 
 DrumAndDance.net
 
@@ -11,19 +11,32 @@ Local folks that will likely join us for D&D (and hangs) are cc:-ed here. (Pleas
 
 https://drumanddance.net/WellfleetFlyer2026.pdf
 
-Please share this info with anyone who may be interested.  But as I have likely mentioned to you, the hangs at my house are not open to the general public.
+https://drumanddance.net/WellfeetlFlyer2026_Small.pdf
+
+https://drumanddance.net/WellfleetFlyer2026_Color.pdf
+
+Please share this info with anyone who may be interested.  I have likely mentioned to you, the hangs at my house are not open to the general public, but feel free to personally invite other friends.
 
 ============================================================================
 
 **Schedule/Agenda**
 
-Plan to get here Friday if possible, and stay until Monday** if you can.   If you drive down Saturday... a reminder that Wellfleet is almost one hour further into the outermost cape beyond my house
+Plan to get here Friday if possible, and stay until Monday** if you can.   If you drive down Saturday... a reminder that Wellfleet is almost one hour further into the outermost cape beyond my house.
 
+<<<<<<< Updated upstream
 Friday evening: everyone on their own for dinner, evening hang and possible drum jam after 8pm-ish, late night shenanigans
 
 Saturday: 
     - morning hang, everyone on their own for breakfast, random small-group drumming
     - afternoon setup in Wellfleet no later than 5PM - current plan is to have a late lunch at a restaurant in the Wellfleet area before setup
+=======
+Friday evening: hang, bring food or eat before, possible evening drum jam after 8pm-ish, late night shenanigans
+
+Saturday: 
+    - morning hang, pot-luck breakfast, random small-group drumming
+    - late lunch at a restaurant in the Wellfleet area before setup
+	- afternoon setup in Wellfleet starting no later than 5PM
+>>>>>>> Stashed changes
     - Yenvalou practice session @ 6pm @ Wellfleet site
     - D&D 7-10
     - Site cleanup
@@ -40,7 +53,4 @@ Sunday: - Sunday morning community brunch (assume short-order chef Jimi will do 
 In rhythm
 Chris
 
-**  - Monday hang is welcome, but Sunday night I will be in New Bedford for Hadestown
-
-
-
+**  Sunday night/Monday hang is welcome, but Sunday night I will be in New Bedford for Hadestown
